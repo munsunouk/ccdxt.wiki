@@ -14,7 +14,7 @@ Welcome to the ccxt wiki!
 ## How To Use
 
 - [User Manual](https://github.com/ccxt/ccxt/wiki/Manual)
-  - [Architecture Overview](https://github.com/ccxt/ccxt/wiki/Manual#overview)
+  - [Exchange Structure](https://github.com/ccxt/ccxt/wiki/Manual#overview)
   - [Instantiation](https://github.com/ccxt/ccxt/wiki/Manual#instantiation)
   - [Exchange Structure](https://github.com/ccxt/ccxt/wiki/Manual#exchange-structure)
   - [Exchange Properties](https://github.com/ccxt/ccxt/wiki/Manual#exchange-properties)
