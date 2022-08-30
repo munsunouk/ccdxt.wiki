@@ -1,4 +1,4 @@
-Welcome to the ccxt wiki!
+Welcome to the ccdxt wiki!
 
 ## General Information
 
